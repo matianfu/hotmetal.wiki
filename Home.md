@@ -59,6 +59,9 @@ Software component:
 
 2. How (html5/javascript) developers prefer to debug like they usually do for web development?
 
+# References
 
+A really good guide on how browser works.
+http://taligarsiel.com/Projects/howbrowserswork1.htm
 
 
